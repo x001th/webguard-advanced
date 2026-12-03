@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Build artifacts
+build/
+dist/
+
+# Reports
+reports/*
+!reports/.gitkeep
+
+# Backups
+backups/
+backup-*/
+*.bak
+*.backup*
+*.pre-*
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store

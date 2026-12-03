@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "webguard-advanced"
+version = "4.0.1"
+description = "Authorized website security assessment orchestrator"
+requires-python = ">=3.10"
+dependencies = ["rich>=13.7", "requests>=2.31", "beautifulsoup4>=4.12", "packaging>=23.2"]
+
+[project.scripts]
+webguard = "webguard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["webguard", "webguard.*"]
+exclude = ["webguard.backup*"]
+
+[tool.setuptools.package-data]
+webguard = ["templates/nuclei/*.yaml"]

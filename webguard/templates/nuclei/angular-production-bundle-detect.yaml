@@ -1,0 +1,18 @@
+id: angular-production-bundle-detect
+
+info:
+  name: Angular Production Bundle Detection
+  author: WebGuard
+  severity: info
+  description: Detects Angular production runtime signatures in discovered JavaScript bundles.
+  tags: tech,angular,discovery
+
+http:
+  - method: GET
+    path:
+      - "{{BaseURL}}/{{jsPath}}"
+    matchers:
+      - type: regex
+        part: body
+        regex:
+          - '(?:_ngZone|ngZone)\.runOutsideAngular\s*\('
